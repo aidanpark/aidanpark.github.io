@@ -23,7 +23,7 @@
 <div class="container">
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: September 19, 2026</p>
+    <p class="updated">Last updated: December 22, 2026</p>
 
     <p>This Privacy Policy describes how Screen Translate ("we", "our", or "the app") handles
         information when you use our Android application.</p>
@@ -42,7 +42,8 @@
     <p>The app uses Android's MediaProjection API to capture what is currently displayed on your
         screen. That image is:</p>
     <ul>
-        <li>Processed on your device using on-device OCR (Google ML Kit) to extract visible text</li>
+        <li>Processed on your device using on-device OCR to extract visible text, except in
+            the one case described in section 3 under "Images sent to Claude"</li>
         <li>Used solely to produce a translation</li>
         <li>Never stored, logged, or sent to us</li>
         <li>Discarded as soon as the translation completes</li>
@@ -62,6 +63,15 @@
         <a href="https://www.deepl.com/privacy">DeepL</a>,
         <a href="https://openai.com/policies/privacy-policy">OpenAI</a>,
         <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>.</p>
+
+    <p><strong>Images sent to Claude.</strong> Some scripts, such as Greek, Hebrew and Tamil, cannot be
+        read on your device. If you select Claude as the engine, have entered your own Anthropic API
+        key, and choose one of these languages as the source language, the app sends a cropped image of
+        the screen instead of text. The image covers the full width of the screen around the text you
+        point at, or the area you selected, so it can include anything else visible there. In Fixed
+        Area mode, a new image is sent when the content of the area changes. The image goes directly
+        from your device to Anthropic. We never receive it, and the app does not store it. No image is
+        sent when the source language is set to Auto, or when you use any other engine.</p>
 
     <h2>4. Context Option (AI Engines)</h2>
     <p>For the AI engines you may enable a context option. When it is on, text recognized elsewhere
